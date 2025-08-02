@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --bcg-color: #232f3e;
+  --text-color: whitesmoke;
+}
+body {
+  height: 100vh;
+  width: 100vw;
+}
+.container {
+  height: 100%;
+  width: 100%;
+}
+header {
+  height: 10%;
+  padding-inline: 10%;
+  background-color: var(--bcg-color);
+}
+.navbar {
+  height: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#heading {
+  color: var(--text-color);
+  font-size: 2rem;
+}
+form input {
+  width: 15rem;
+  padding-left: 0.5rem;
+}
+form button {
+  width: 4rem;
+  color: grey;
+  background-color: yellow;
+}
+form input,
+form button {
+  height: 2rem;
+  font-size: 1rem;
+  border-radius: 0.25rem;
+  border: none;
+}
+form button:hover {
+  cursor: pointer;
+}
+main {
+  height: 80%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.searchBox {
+  font-size: 2rem;
+  height: max-content;
+  width: max-content;
+}
+.contentBox {
+  height: 80%;
+  width: 70%;
+  box-shadow: 0px 0px 6px 2px rgb(194, 193, 193);
+  display: flex;
+}
+.imageDiv {
+  height: 100%;
+  width: 40%;
+}
+#image {
+  height: 100%;
+  width: 100%;
+}
+.details {
+  height: 100%;
+  width: 60%;
+  padding-block: 1.5rem;
+  padding-inline: 2.5rem;
+}
+#movieName {
+  font-size: 2.25rem;
+  text-align: center;
+}
+#rating {
+  text-align: center;
+  font-size: 1.1em;
+  margin: 0.5rem 0 1.25rem 0;
+}
+.genre {
+  display: flex;
+  justify-content: center;
+}
+.genre div {
+  height: 2rem;
+  font-size: 1.25rem;
+  color: var(--text-color);
+  background-color: var(--bcg-color);
+  padding: 0.5rem;
+  margin-inline: 0.5rem;
+  border-radius: 0.25rem;
+  display: flex;
+  align-items: center;
+}
+.details p {
+  font-size: 1.1rem;
+  margin-top: 1.5rem;
+}
+.hide {
+  display: none;
+}
+footer {
+  height: 10%;
+  font-size: 1.25rem;
+  color: var(--text-color);
+  background-color: var(--bcg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

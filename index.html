@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie App</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <nav class="navbar">
+          <h1 id="heading">Movie Guide App</h1>
+          <form action="#" method="GET">
+            <input type="text" placeholder="Search Movie" id="inputText"/>
+            <button id="searchBtn">Search</button>
+          </form>
+        </nav>
+      </header>
+      <main>
+        <section class="searchBox">Search Movie Details Here....</section>
+        <section class="contentBox hide">
+          <div class="imageDiv">
+            <img src="#" alt="movieImage" id="image" />
+          </div>
+          <div class="details">
+            <h1 id="movieName"></h1>
+            <h6 id="rating">
+              Rating: <span>&#9734; </span><span id="ratingVal"></span>
+            </h6>
+            <div class="genre"></div>
+            <p><b>Released Date: </b><span id="releasedDate"></span></p>
+            <p><b>Duration: </b><span id="durationTime"></span></p>
+            <p><b>Cast: </b><span id="cast"></span></p>
+            <p><b>Plot: </b><span id="plot"></span></p>
+          </div>
+        </section>
+      </main>
+      <footer>&copy; 2023 Movie Guide App</footer>
+    </div>
+  </body>
+</html>
